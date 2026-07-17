@@ -1,4 +1,4 @@
-import { getCreate2Address, solidityPackedKeccak256, solidityPacked } from '@armchain-ethersv6/ethers'
+import { getCreate2Address, solidityPackedKeccak256, solidityPacked } from '@itszaaarrr/pq-ethers'
 import { BigintIsh, CurrencyAmount, Percent, Price, sqrt, Token } from '@armchain/sdk-core'
 import JSBI from 'jsbi'
 import invariant from 'tiny-invariant'

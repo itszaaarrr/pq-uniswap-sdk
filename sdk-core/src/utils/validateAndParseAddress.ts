@@ -1,4 +1,4 @@
-import { getAddress } from '@armchain-ethersv6/ethers'
+import { getAddress } from '@itszaaarrr/pq-ethers'
 
 /**
  * Validates an address and returns the parsed (checksummed) version of that address

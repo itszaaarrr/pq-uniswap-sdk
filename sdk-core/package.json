@@ -19,12 +19,12 @@
     "test": "tsdx test"
   },
   "dependencies": {
-    "@armchain-ethersv6/ethers": "^6.13.5",
     "big.js": "^5.2.2",
     "decimal.js-light": "^2.5.0",
     "jsbi": "^3.1.4",
     "tiny-invariant": "^1.1.0",
-    "toformat": "^2.0.0"
+    "toformat": "^2.0.0",
+    "@itszaaarrr/pq-ethers": "^6.13.5"
   },
   "devDependencies": {
     "@types/big.js": "^4.0.5",

@@ -1,5 +1,5 @@
-import { getAddress, concat, zeroPadValue, keccak256, toUtf8Bytes } from '@armchain-ethersv6/ethers'
-import type { BytesLike } from '@armchain-ethersv6/ethers'
+import { getAddress, concat, zeroPadValue, keccak256, toUtf8Bytes } from '@itszaaarrr/pq-ethers'
+import type { BytesLike } from '@itszaaarrr/pq-ethers'
 
 export function computeZksyncCreate2Address(
   sender: string,

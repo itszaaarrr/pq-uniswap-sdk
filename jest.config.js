@@ -10,7 +10,7 @@ module.exports = {
         '^.+\\.jsx?$': ['babel-jest', { presets: [['@babel/preset-env', { targets: { node: 'current' } }]] }],
       },
       transformIgnorePatterns: [
-        'node_modules/(?!(@noble|@armchain-ethersv6)/)',
+        'node_modules/(?!(@noble|@itszaaarrr)/)',
       ],
     },
     {
@@ -22,7 +22,7 @@ module.exports = {
         '^.+\\.jsx?$': ['babel-jest', { presets: [['@babel/preset-env', { targets: { node: 'current' } }]] }],
       },
       transformIgnorePatterns: [
-        'node_modules/(?!(@noble|@armchain-ethersv6)/)',
+        'node_modules/(?!(@noble|@itszaaarrr)/)',
       ],
     },
   ],
