@@ -1,4 +1,4 @@
-import { getAddress } from '@itszaaarrr/pq-ethers'
+import { getAddress } from 'pq-ethersjs'
 
 /**
  * Validates an address and returns the parsed (checksummed) version of that address
