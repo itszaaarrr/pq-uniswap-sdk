@@ -1,0 +1,23 @@
+{
+  "name": "armchain-uniswap-sdk",
+  "version": "1.0.0",
+  "description": "Armchain SDK",
+  "private": true,
+  "workspaces": [
+    "sdk-core",
+    "v2-sdk"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=sdk-core && npm run build --workspace=v2-sdk",
+    "build:core": "npm run build --workspace=sdk-core",
+    "build:v2": "npm run build --workspace=v2-sdk",
+    "test": "jest",
+    "test:core": "jest --selectProjects sdk-core",
+    "test:v2": "jest --selectProjects v2-sdk",
+    "lint": "npm run lint --workspaces",
+    "clean": "rm -rf sdk-core/dist v2-sdk/dist"
+  },
+  "engines": {
+    "node": ">=10"
+  }
+}
